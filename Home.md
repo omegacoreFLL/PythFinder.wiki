@@ -7,7 +7,7 @@
 <br/>
 
 <p align="right">
-    <a href=[999]>Next page →</a>
+    [Next page →][999]
 </p>
 
 [999]: https://github.com/omegacoreFLL/PythFinder/wiki/Introduction#inspiration-for-this-project
