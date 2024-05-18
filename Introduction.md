@@ -1,25 +1,5 @@
 
-# **PythFinder's Extended Documentation**
-
-
-***
-*Wellcome to the full-explanation of Omega Core's motion profiling library!*
-
-***
-
-We covered the basic functionalities provided by PythFinder in our 'README.md' file, but we still have some tricks up our sleeves.
-
-The scope of this documentation is to explain in detail each part of our code, discussing both the actual implementation and the logic behind,
-because, building these **roadrunner-inspired** features, we couldn't find any research online explaining the process necessary to accomplish such
-a complex trajectory generator.
-
-<br/>
-
-In the next few pages we'll take each component piece by piece.
-
-<br/>
-
-# **Inspiration for this Project**
+# **Inspiration for this project**
 
 Having a background as a singe programmer in the **FTC** (First Tech Challenge) competition, Contraș Adrian quickly became interested in the motion planning problematic (for wheeled robots). There is a very popular open-source library used by 80% of the teams to write autonomus routines, because it incorporates a complicated infrastructure, lots of functionalities through high level math, while keeping a user-friendly interface. 
 
@@ -40,3 +20,26 @@ This is where we came in with **PythFinder**!
 <br/>
 
 # What makes PythFinder unique?
+
+
+
+<br/>
+
+# **Extended Documentation**
+
+***
+*Wellcome to the full-explanation of Omega Core's motion profiling library!*
+
+***
+
+We covered the basic functionalities provided by PythFinder in our 'README.md' file, but we still have some tricks up our sleeves.
+
+The scope of this documentation is to explain in detail each part of our code, discussing both the actual implementation and the logic behind,
+because, building these **roadrunner-inspired** features, we couldn't find any research online explaining the process necessary to accomplish such
+a complex trajectory generator.
+
+<br/>
+
+In the next few pages we'll take each component piece by piece.
+
+<br/>
