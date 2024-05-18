@@ -73,7 +73,12 @@ def __drawXY(self, screen: pygame.Surface):
 ```
 <br/>
 
-### [*<--- previous page*][998] &emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp; [*next page --->*][999]
+<p align="right">
+    <a href=https://github.com/omegacoreFLL/PythFinder/wiki/Robot >next page →</a>
+</p>
+<p align="left">
+    <a href=https://github.com/omegacoreFLL/PythFinder/wiki/Window-size >← previous page</a>
+</p>
 
-[998]: https://github.com/omegacoreFLL/PythFinder/wiki/Window-size "..."
-[999]: https://github.com/omegacoreFLL/PythFinder/wiki/Robot "..."
+[998]: https://github.com/omegacoreFLL/PythFinder/wiki/Window-size
+[999]: https://github.com/omegacoreFLL/PythFinder/wiki/Robot
