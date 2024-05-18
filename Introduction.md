@@ -74,7 +74,7 @@ In the next few pages we'll take each component piece by piece.
 
 <br/>
 
-### [*<--- previous page*][998] &emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp; [*next page --->*][999]
+### [*<--- previous page*][998] &emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp; [*next page --->*][999]
 
 [998]: https://github.com/omegacoreFLL/PythFinder/wiki/Introduction#inspiration-for-this-project "..."
 [999]: https://github.com/omegacoreFLL/PythFinder/wiki/Window-size "..."
