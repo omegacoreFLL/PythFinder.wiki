@@ -36,7 +36,12 @@ In extreme cases, resizing can still get one of the values out of bounds. In thi
 ```
 <br/>
 
-### [*<--- previous page*][998] &emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp; [*next page --->*][999]
+<p align="right">
+    <a href=https://github.com/omegacoreFLL/PythFinder/wiki/Background >Next page →</a>
+</p>
+<p align="left">
+    <a href=https://github.com/omegacoreFLL/PythFinder/wiki/Introduction#inspiration-for-this-project>← Previous page</a>
+</p>
 
-[998]: https://github.com/omegacoreFLL/PythFinder/wiki/Introduction#inspiration-for-this-project "..."
-[999]: https://github.com/omegacoreFLL/PythFinder/wiki/Background "..."
+[998]: https://github.com/omegacoreFLL/PythFinder/wiki/Introduction#inspiration-for-this-project
+[999]: https://github.com/omegacoreFLL/PythFinder/wiki/Background
