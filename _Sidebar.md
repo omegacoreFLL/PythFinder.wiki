@@ -11,6 +11,7 @@
 # **Interface**
 ### [Window size][7]
 ### [Background][8]
+### [Robot][9]
 
 
 
@@ -25,4 +26,4 @@
 [6]: https://github.com/omegacoreFLL/PythFinder/wiki/Introduction#extended-documentation "..."
 [7]: https://github.com/omegacoreFLL/PythFinder/wiki/Window-size "..."
 [8]: https://github.com/omegacoreFLL/PythFinder/wiki/Background "..."
-
+[9]: https://github.com/omegacoreFLL/PythFinder/wiki/Robot "..."
