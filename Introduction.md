@@ -16,3 +16,6 @@ a complex trajectory generator.
 <br/>
 
 In the next few pages we'll take each component piece by piece.
+
+<br/>
+<br/>
