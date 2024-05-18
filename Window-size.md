@@ -34,3 +34,9 @@ In extreme cases, resizing can still get one of the values out of bounds. In thi
     
     # similar for height
 ```
+<br/>
+
+### [*<--- previous page*][998] &emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp; [*next page --->*][999]
+
+[998]: https://github.com/omegacoreFLL/PythFinder/wiki/Introduction#inspiration-for-this-project "..."
+[999]: https://github.com/omegacoreFLL/PythFinder/wiki/Background "..."
