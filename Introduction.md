@@ -35,6 +35,8 @@ This is where we came in with **PythFinder**!
 
 # **Future plans**
 
+This is just the beginning of our library. We did 'a bit of everything' to show a proof of concept. Our future plans resume to gradual improvements in each area of the simulator (interface, menu, syntax, trajectory generation etc.), by us and others wanting to help. Abstraction and letting room for improvements are essential practices for achieving a continuous progress. Expect us to release little improved-versions once in a while. A feedback section is also opened to signal any issues or wanted implementations, so we know to adress them.
+
 <br/>
 
 # **Extended documentation**
