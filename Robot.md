@@ -42,13 +42,18 @@ How does is teleport? Setting the pose. You can also set a pose the robot to be 
 This class is also responsable for displaying robot position information (in the right-down corner) and cursor position (in the left-down corner), both in field coordinates. This is done exactly like the 'x' and 'y' text renders from the [background][2].
 <br/>
 
-### [*<--- previous page*][998] &emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp; [*next page --->*][999]
+<p align="right">
+    <a href=https://github.com/omegacoreFLL/PythFinder/wiki/Robot >next page →</a>
+</p>
+<p align="left">
+    <a href=https://github.com/omegacoreFLL/PythFinder/wiki/Background >← previous page</a>
+</p>
 
-[998]: https://github.com/omegacoreFLL/PythFinder/wiki/Background "..."
-[999]: https://github.com/omegacoreFLL/PythFinder/wiki/Robot "..."
+[998]: https://github.com/omegacoreFLL/PythFinder/wiki/Background
+[999]: https://github.com/omegacoreFLL/PythFinder/wiki/Robot
 
 
 
 [0]: https://medium.com/@nahmed3536/wheel-odometry-model-for-differential-drive-robotics-91b85a012299 "excellent explanation of differential drive kinematics / odometry"
-[1]: https://github.com/omegacoreFLL/PythFinder/blob/main/pythfinder/Components/robot.py '...'
-[2]: https://github.com/omegacoreFLL/PythFinder/wiki/Background '...'
+[1]: https://github.com/omegacoreFLL/PythFinder/blob/main/pythfinder/Components/robot.py
+[2]: https://github.com/omegacoreFLL/PythFinder/wiki/Background
