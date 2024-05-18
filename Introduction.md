@@ -76,10 +76,10 @@ In the next few pages we'll take each component piece by piece.
 
 
 <p align="right">
-    <a href=[999]>Next page →</a>
+    <a href=https://github.com/omegacoreFLL/PythFinder/wiki title="...">Next page →</a>
 </p>
 <p align="left">
-    <a href=[998]>← Previous page</a>
+    <a href=https://github.com/omegacoreFLL/PythFinder/wiki/Window-size title="..."[998]>← Previous page</a>
 </p>
 
 [998]: https://github.com/omegacoreFLL/PythFinder/wiki "..."
