@@ -1,1 +1,8 @@
-Welcome to the PythFinder wiki!
+<br/>
+
+***
+*Wellcome to the full-explanation of Omega Core's motion profiling library!*
+***
+
+<br/>
+
