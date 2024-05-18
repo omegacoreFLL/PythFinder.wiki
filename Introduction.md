@@ -74,4 +74,8 @@ In the next few pages we'll take each component piece by piece.
 
 <br/>
 
+### &emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp; [*next page --->*][999]
+
+[999]: https://github.com/omegacoreFLL/PythFinder/wiki/Introduction#inspiration-for-this-project
+
 [1]: https://github.com/omegacoreFLL/PythFinder/blob/main/README.md "readme documentation"
