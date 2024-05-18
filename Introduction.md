@@ -1,3 +1,6 @@
+***
+*Wellcome to the full-explanation of Omega Core's motion profiling library!*
+***
 
 # **Inspiration for this project**
 
@@ -21,16 +24,20 @@ This is where we came in with **PythFinder**!
 
 # What makes PythFinder unique?
 
-
+* alike roadrunner, this library doesn't install directly on the robot, resulting in faster calculations ;
+* the simulator, trajectory builder and generator are all packaged in one single library, while maintaining the friendly look, similar to roadrunner's ;
+* the core logic behind the implementation is completely different (will be covered if the following sections) ;
+* allows the user to manualy drive the robot on the simulator with a controller ;
+* generates all necessary trajectory values into a '.txt' file, to be uploaded on the robot (an inovative solution that wasn't used until our library, from what we've seen) ;
+* allows the user to change the interface without changing the code, just from the interface menu ;
 
 <br/>
 
-# **Extended Documentation**
+# **Future plans**
 
-***
-*Wellcome to the full-explanation of Omega Core's motion profiling library!*
+<br/>
 
-***
+# **Extended documentation**
 
 We covered the basic functionalities provided by PythFinder in our 'README.md' file, but we still have some tricks up our sleeves.
 
