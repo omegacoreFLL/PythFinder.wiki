@@ -1,4 +1,4 @@
-First element we'll discuss is the display window size. Although this may seem a simple part, we decided to do a more complicated implementation to let the user customize the size. The default window size is *1000px x 1500px*, which were the values use throughout the development. 
+First element we'll discuss is the display window size. Although this may seem a simple part, we decided to do a more complicated implementation to let the user customize the size. The default window size is *``1000px x 1500px``*, which were the values use throughout the development. 
 
 Limitations were introduced, so that the user doesn't give an unethical dimension. Insead of clipping the input values to the margins, we tried to keep the aspect ratio the user gave, like a downscale of the values:
 
