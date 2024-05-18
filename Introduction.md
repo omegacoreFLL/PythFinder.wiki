@@ -1,7 +1,3 @@
-***
-*Wellcome to the full-explanation of Omega Core's motion profiling library!*
-***
-
 # **Inspiration for this project**
 
 Having a background as a singe programmer in the **FTC** (First Tech Challenge) competition, Contraș Adrian quickly became interested in the motion planning problematic (for wheeled robots). There is a very popular open-source library used by 80% of the teams to write autonomus routines, because it incorporates a complicated infrastructure, lots of functionalities through high level math, while keeping a user-friendly interface. 
