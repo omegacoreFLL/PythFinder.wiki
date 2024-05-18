@@ -6,6 +6,8 @@
 
 <br/>
 
-### &emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp; [*next page --->*][999]
+<p align="right">
+    <a href=[999]>Next page →</a>
+</p>
 
 [999]: https://github.com/omegacoreFLL/PythFinder/wiki/Introduction#inspiration-for-this-project
