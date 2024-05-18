@@ -1,6 +1,6 @@
 # **Overview**
-## *Home*
-## *Introduction*
+## Home
+## Introduction
 ### Inspiration for this project
 ### What makes PythFinder unique?
 ### Future plans
