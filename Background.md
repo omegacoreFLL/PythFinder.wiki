@@ -16,9 +16,8 @@ def onScreen(self, screen: pygame.Surface):
     self.__drawArrows(screen)
     self.__drawXY(screen)
 ```
-<br/>
-<br/>
-<br/>
+
+***
 
 To draw the grid, we define the unit measure conversion (from ``decimeters`` to ``pixels``). Knowing the screen size (in pixels), we can calculate how many lines with the desired unit measure are visible on the screen, vertically and horizontally. Starting from the origin, we go in the positive direction and draw each line and its symmetrical:
 
@@ -42,11 +41,33 @@ def __drawGrid(self, screen: pygame.Surface):
 The axis are pretty straightforward, just lines from the origin (middle of each dimension, in pygame's coordinates):
 
 ```python
+# snippet from 'background.py'
 def __drawAxis(self, screen: pygame.Surface):
     pygame.draw.line(screen, self.constants.AXIS_COLOR, self.negative_x, self.positive_x, width = 4)
     pygame.draw.line(screen, self.constants.AXIS_COLOR, self.negative_y, self.positive_y, width = 4)
 ```
 
-<br/>
-<br/>
-The pygame screen uses a very different coordinate system than the reference coordinate system of the robot. It's origin is in the top-left corner of the game window, positive X to the right and positive Y down. All the pygame methods take in coordinates in their system, so to exclude the confusion between the two, we worked with the data in our coordinates and finally transform the data into pygame's coordinates, with custom methods:
+Knowing the edge points of the axis (the tip of the arrow) and coordinates for the the other point, defined by a constant, we can easily draw the arrows too:
+
+```python
+# snippet from 'background.py'
+def __drawArrows(self, screen: pygame.Surface):
+    # on X field axis
+    pygame.draw.line(screen, self.constants.AXIS_COLOR, 
+            self.positive_x, self.x_arrow_point_left, width = 4)
+    pygame.draw.line(screen, self.constants.AXIS_COLOR, 
+            self.positive_x, 
+            point2Tuple(self.symmetrical(tuple2Point(self.x_arrow_point_left), Axis.X)), 
+            width = 4)
+
+    # similar for the Y axis
+```
+
+And finally, the 'X' and 'Y' axis names are just texts rendered into images, displayed on the screen in a fixed position, relative to the axis:
+
+```python
+# snippet from 'background.py'
+def __drawXY(self, screen: pygame.Surface):
+    screen.blit(self.x_coord, self.x_rectangle)
+    screen.blit(self.y_coord, self.y_rectangle)
+```
