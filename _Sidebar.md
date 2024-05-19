@@ -26,6 +26,7 @@
     - [Naive implementation][19]
     - [Abstract implementation][20]
     - [Button types][21]
+- [Menus][22]
 
 # **Trajectory**
 
@@ -36,7 +37,7 @@
 [1]: https://github.com/omegacoreFLL/PythFinder/wiki/Introduction
 [2]: https://github.com/omegacoreFLL/PythFinder/wiki/Introduction#inspiration-for-this-project 
 [3]: https://github.com/omegacoreFLL/PythFinder/wiki/Introduction#what-makes-pythfinder-unique 
-[4]: https://github.com/omegacoreFLL/PythFinder/wiki/Introduction#future-plans 
+[4]: https://github.com/omegacoreFLL/PythFinder/wiki/Introduction#future-plans
 [5]: https://github.com/omegacoreFLL/PythFinder/wiki/Introduction#technology-utilized 
 [6]: https://github.com/omegacoreFLL/PythFinder/wiki/Introduction#library-stability 
 [7]: https://github.com/omegacoreFLL/PythFinder/wiki/Introduction#extended-documentation 
@@ -54,3 +55,4 @@
 [19]: https://github.com/omegacoreFLL/PythFinder/wiki/Buttons#naive-implementation
 [20]: https://github.com/omegacoreFLL/PythFinder/wiki/Buttons#abstraction-implementation
 [21]: https://github.com/omegacoreFLL/PythFinder/wiki/Buttons#button-types
+[22]: https://github.com/omegacoreFLL/PythFinder/wiki/Menus
