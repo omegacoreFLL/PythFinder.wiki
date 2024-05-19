@@ -78,13 +78,13 @@ Pressing a button is done with the ``○ / B`` button on the controller, but the
 <br/>
 
 <p align="right">
-    <a href=https://github.com/omegacoreFLL/PythFinder/wiki/Buttons#button-types >next page →</a>
+    <a href=https://github.com/omegacoreFLL/PythFinder/wiki/Menus >next page →</a>
 </p>
 <p align="left">
     <a href=https://github.com/omegacoreFLL/PythFinder/wiki/Controls >← previous page</a>
 </p>
 
 [998]: https://github.com/omegacoreFLL/PythFinder/wiki/Controls
-[999]: https://github.com/omegacoreFLL/PythFinder/wiki/Buttons#button-types
+[999]: https://github.com/omegacoreFLL/PythFinder/wiki/Menus
 
 [0]: https://github.com/omegacoreFLL/PythFinder/blob/main/pythfinder/Components/Menu/buttons.py
