@@ -1,5 +1,5 @@
 <p align="right">
-    <em>code found in '<a href="https://github.com/omegacoreFLL/PythFinder/blob/main/pythfinder/Components/tail.py">trail.py</a>'</em>
+    <em>code found in '<a href="https://github.com/omegacoreFLL/PythFinder/blob/main/pythfinder/Components/trail.py">trail.py</a>'</em>
 </p>
 
 We define the trail as a ``collection of points`` the center of the robot has been to. Storing them in a list and displaying them with pygame already starts to look like a trail, but there is an issue. Depending on the speed, points will be further apart and it'll lose it's trail aspect. We can fix this by drawing lines between each 2 consecutive points.
