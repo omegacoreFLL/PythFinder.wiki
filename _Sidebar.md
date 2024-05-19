@@ -1,23 +1,24 @@
 # **Overview**
-### [Home][0]
+- [Home][0]
 # **Introduction**
-### [Inspiration for this project][1]
-### [What makes PythFinder unique?][2]
-### [Future plans][3]
-### [Technology utilized][4]
-### [Library stability][5]
-### [Extended documentation][6]
+- [Inspiration for this project][1]
+- [What makes PythFinder unique?][2]
+- [Future plans][3]
+- [Technology utilized][4]
+- [Library stability][5]
+- [Extended documentation][6]
 
 # **Interface**
-### [Window size][7]
-### [Background][8]
-### [Robot][9]
-### [Trail][10]
-### [Table][11]
-### [Fade][12]
-### [Constants][13]
+- [Window size][7]
+- [Background][8]
+- [Robot][9]
+    - [Trail][10]
+- [Table][11]
+- [Fade][12]
+- [Constants][13]
 
 # **Menu**
+- [Buttons][14]
 
 # **Trajectory**
 
@@ -38,4 +39,4 @@
 [11]: https://github.com/omegacoreFLL/PythFinder/wiki/Table-&-Fade#table
 [12]: https://github.com/omegacoreFLL/PythFinder/wiki/Table-&-Fade#fade
 [13]: https://github.com/omegacoreFLL/PythFinder/wiki/Constants
-
+[14]: https://github.com/omegacoreFLL/PythFinder/wiki/Buttons
