@@ -1,4 +1,4 @@
-The menu is a quite complex feature, so bear with me.
+The menu is a quite complex feature, so bear with me. Brief explanations are also found in the '[buttons.py][0]' file
 
 ***
 
@@ -35,7 +35,29 @@ And now we introduce the notion of ``button linking``. Having 4 different option
 
 And how does the user know which button is selected? Here color coding comes is. Each button is made up of it's respective quadrant surrounding it and the name, an image with just text, suggestive names for their functionalities. In our team's branding, green and white are the two main colors, so we decided to make the ``selected buttons -- light green`` and ``not selected buttons -- white``.
 
-One more concept we want to talk about is ``link remembrance``
+One more concept we want to talk about is ``link remembrance``. In some particular cases, you would like to override the linking aspect of the button, and instead go to the button you came from. This is very useful when buttons travel multiple menus and have multiple other buttons to point to. Instead of selecting from those, it just goes back to the one it came from. This '*remembrance*' can be applied for each of the 4 directions of movement.
+
+You can also link remembrances from a button to another. You can see this feature used for the '*home*' button. it uses the same remembrances as the '*options*' button.
+
+Confused yet? There's more to come...
+
+<br/>
+
+## **Button types**
+
+Having a base of abstraction, an ``AbstractButton`` class, we can further expand it into different types of buttons, depending on their uses. Our classification looks something like this:
+- ``empty button``: used only for moving through buttons. Can't be pressed but can be selected ;
+- ``dynamic button``: used for faster moving through buttons. When clicked, it automatically selects other button ;
+- ``toggle button``: used for ON/OFF menu applications. Supports different links for each state ;
+- ``input button``: it's a modified toggle button. It gets input from the keyboard. It supports: cms, percents, colors, paths and fonts, tho not all are implemented ;
+- ``bool button``: maybe the most simple button, is the base of the toggle button. Just sets constants ON/OFF, doesn't have any impact on the interface appearance ;
+
+<br/>
+
+Let's take them one by one:
 
 
 
+
+
+[0]: https://github.com/omegacoreFLL/PythFinder/blob/main/pythfinder/Components/Menu/buttons.py
