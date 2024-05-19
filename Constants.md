@@ -48,13 +48,13 @@ It is also used to load all the images making up the actual interface menu, scal
 <br/>
 
 <p align="right">
-    <a href=https://github.com/omegacoreFLL/PythFinder/wiki/Buttons >next page →</a>
+    <a href=https://github.com/omegacoreFLL/PythFinder/wiki/Controls >next page →</a>
 </p>
 <p align="left">
     <a href=https://github.com/omegacoreFLL/PythFinder/wiki/Table-&-Fade#fade >← previous page</a>
 </p>
 
 [998]: https://github.com/omegacoreFLL/PythFinder/wiki/Table-&-Fade#fade
-[999]: https://github.com/omegacoreFLL/PythFinder/wiki/Buttons
+[999]: https://github.com/omegacoreFLL/PythFinder/wiki/Controls
 
 [0]: https://github.com/omegacoreFLL/PythFinder/blob/main/pythfinder/Components/Constants/constants.py
