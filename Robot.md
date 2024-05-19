@@ -3,13 +3,13 @@ The pygame screen uses a very different coordinate system than the reference coo
 ```python
 # snippet from 'robot.py'
 def toFieldCoords(self, pose: Pose):
-    return Pose((self.constants.screen_size.half_h - pose.y) * self.constants.HALF_UNIT_MEASURE_LINE / self.constants.PIXELS_2_DEC, 
-                (pose.x - self.constants.screen_size.half_w) * self.constants.HALF_UNIT_MEASURE_LINE / self.constants.PIXELS_2_DEC, 
+    return Pose((self.constants.screen_size.half_h - pose.y) * 10 / self.constants.PIXELS_2_DEC, 
+                (pose.x - self.constants.screen_size.half_w) * 10 / self.constants.PIXELS_2_DEC, 
                 normalizeDegrees(pose.head - 90))
     
 def toWindowCoords(self, pose: Pose):
-    return Pose(self.constants.screen_size.half_w + pose.y * self.constants.PIXELS_2_DEC / self.constants.HALF_UNIT_MEASURE_LINE, 
-                self.constants.screen_size.half_h - pose.x * self.constants.PIXELS_2_DEC / self.constants.HALF_UNIT_MEASURE_LINE, 
+    return Pose(self.constants.screen_size.half_w + pose.y * self.constants.PIXELS_2_DEC / 10, 
+                self.constants.screen_size.half_h - pose.x * self.constants.PIXELS_2_DEC / 10, 
                 normalizeDegrees(pose.head + 90))
 ```
 <br/>
