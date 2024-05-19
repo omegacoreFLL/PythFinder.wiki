@@ -57,6 +57,24 @@ Having a base of abstraction, an ``AbstractButton`` class, we can further expand
 
 Let's take them one by one:
 
+The ``Empty Button`` was created for the sole purpose of having an instance to select. We wanted to have gost-buttons, unable to be pressed, unable to be selected and unable to be seen. This is used on the main menu, it's the main button selected when entering the menu.
+
+The ``Dynamic Button`` is more complex. It needs to know the image / surface to display when not selected and the one to display when it's selected. It has a separate link, which is activated when the button is pressed. This external link allows the user to move through different menu pages.
+
+The ``Toggle Button`` allows the user to toggle different menus. When pressed, this button works as a boolean, having ON and OFF states. This button also can have separate rows of links for each of those two states.
+
+The ``Input Button`` is the most unique one. It's the only button that generates a surface from text input, firstly the constant's value, then the user's input. It needs to know what type of value does it store, as described above.<br/>
+Using pygame's keyboard input reciever, the simulator collects each character as the input. When the button is pressed, it enters writing mode. In this mode, the value displayed will dissapear, and instead show a "_" character. The text list From now, every character will be added to a list, excepting *backspace*, which removes the last one, and *return* which is one way to exit writing mode. Then, depending on what data does the button store, you can write values in.<br/>
+Exiting with *return*, by clicking again on the button or by moving to other button, the simulator will check if the input value is valid. If so, congrats, you've just changed a value! Otherwise, the value displayed before will continue to display.
+
+The ``Bool Button`` works exactly like a Toggle Button, but it doesn't have extra links. It toggles the value of a constant boolean, not the visibility of some object. It also takes more images as parameters (4 to be exact), for each of the ON and OFF states.<br/>
+This one, along with other types of buttons, has a 'check()' method. In how we have built this, the values of the constants can change, but their display wouldn't. This resulted into visual bugs. It would only happen when the constants were changed by the simulator itself, not by the user. Not wanting to validate the button appearance each loop, this method was the solution.
+
+Each of the input types (stored as enums) are associated with their respective 'extension' (percent with '%', distance with 'cm' etc.).
+<br/>
+
+Pressing a button is done with the ``○ / B`` button on the controller, but the ``left bumper`` can be used to set the current selected button to it's default value. Default in this case means the value it was initialized with, the value set when passing a '*Constants*' object to the simulator.
+
 
 
 
