@@ -1,3 +1,7 @@
+<p align="right">
+    <em>code found in '<a href="https://github.com/omegacoreFLL/PythFinder/blob/main/pythfinder/Components/Constants/screenSize.py">screenSize.py</a>'</em>
+</p>
+
 First element we'll discuss is the display window size. Although this may seem a simple part, we decided to do a more complicated implementation to let the user customize the size. The default window size is *``1000px x 1500px``*, which were the values use throughout the development. 
 
 Limitations were introduced, so that the user doesn't give an unethical dimension. Insead of clipping the input values to the margins, we tried to keep the aspect ratio the user gave, like a downscale of the values:
@@ -34,7 +38,9 @@ In extreme cases, resizing can still get one of the values out of bounds. In thi
     
     # similar for height
 ```
+
 <br/>
+
 
 <p align="right">
     <a href=https://github.com/omegacoreFLL/PythFinder/wiki/Background >next page →</a>
@@ -43,5 +49,6 @@ In extreme cases, resizing can still get one of the values out of bounds. In thi
     <a href=https://github.com/omegacoreFLL/PythFinder/wiki/Introduction#inspiration-for-this-project>← previous page</a>
 </p>
 
+[0]: https://github.com/omegacoreFLL/PythFinder/blob/main/pythfinder/Components/Constants/screenSize.py
 [998]: https://github.com/omegacoreFLL/PythFinder/wiki/Introduction#inspiration-for-this-project
 [999]: https://github.com/omegacoreFLL/PythFinder/wiki/Background
