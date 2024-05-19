@@ -43,8 +43,16 @@ It is also used to load all the images making up the actual interface menu, scal
 * ``FREEZE_TRAIL`` = when set to True, no more updates on the trail component is done ;
 * ``DRAW_TABLE`` = when set to True, enters the field mode ;
 
+<br/>
 
+<p align="right">
+    <a href=https://github.com/omegacoreFLL/PythFinder/wiki/Constants >next page →</a>
+</p>
+<p align="left">
+    <a href=https://github.com/omegacoreFLL/PythFinder/wiki/Table-&-Fade#fade >← previous page</a>
+</p>
 
-
+[998]: https://github.com/omegacoreFLL/PythFinder/wiki/Table-&-Fade#fade
+[999]: https://github.com/omegacoreFLL/PythFinder/wiki/Constants
 
 [0]: https://github.com/omegacoreFLL/PythFinder/blob/main/pythfinder/Components/Constants/constants.py
