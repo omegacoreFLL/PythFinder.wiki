@@ -76,10 +76,10 @@ def onScreen(self, screen: pygame.Surface):
 <br/>
 
 <p align="right">
-    <a href=https://github.com/omegacoreFLL/PythFinder/wiki/Buttons#button-types >next page →</a>
+    <a href=https://github.com/omegacoreFLL/PythFinder/wiki/Menus >next page →</a>
 </p>
 <p align="left">
-    <a href=https://github.com/omegacoreFLL/PythFinder/wiki/Menus >← previous page</a>
+    <a href=https://github.com/omegacoreFLL/PythFinder/wiki/Buttons#button-types >← previous page</a>
 </p>
 
 [998]: https://github.com/omegacoreFLL/PythFinder/wiki/Buttons#button-types
