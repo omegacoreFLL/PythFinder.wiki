@@ -1,3 +1,7 @@
+<p align="right">
+    <em>code found in '<a href="https://github.com/omegacoreFLL/PythFinder/blob/main/pythfinder/Components/background.py">background.py</a>'</em>
+</p>
+
 To understand every element of the screen we need to know... how does pygame work?
 
 As you may know, a video is made out of many pictures put together. Depending on how fast the displayed picture changes, you'll see that video at a different speed. Depending on how many of these images you see in one second, you get you **FRAMES PER SECOND** (FPS). The bigger the FPS, the smoother the video looks like.
