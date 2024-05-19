@@ -12,18 +12,25 @@
 ### [Window size][7]
 ### [Background][8]
 ### [Robot][9]
+### [Trail][10]
+### [Table][11]
+### [Fade][12]
 
 
 
 ![pyth_finder_sticker_dark](https://github.com/omegacoreFLL/PythFinder/assets/159171107/255c34ba-769e-4ce9-8f0f-aec9df592331)
 
-[0]: https://github.com/omegacoreFLL/PythFinder/wiki "..."
-[1]: https://github.com/omegacoreFLL/PythFinder/wiki/Introduction#inspiration-for-this-project "..."
-[2]: https://github.com/omegacoreFLL/PythFinder/wiki/Introduction#what-makes-pythfinder-unique "..."
-[3]: https://github.com/omegacoreFLL/PythFinder/wiki/Introduction#future-plans "..."
-[4]: https://github.com/omegacoreFLL/PythFinder/wiki/Introduction#technology-utilized "..."
-[5]: https://github.com/omegacoreFLL/PythFinder/wiki/Introduction#library-stability "..."
-[6]: https://github.com/omegacoreFLL/PythFinder/wiki/Introduction#extended-documentation "..."
-[7]: https://github.com/omegacoreFLL/PythFinder/wiki/Window-size "..."
-[8]: https://github.com/omegacoreFLL/PythFinder/wiki/Background "..."
-[9]: https://github.com/omegacoreFLL/PythFinder/wiki/Robot "..."
+[0]: https://github.com/omegacoreFLL/PythFinder/wiki 
+[1]: https://github.com/omegacoreFLL/PythFinder/wiki/Introduction#inspiration-for-this-project 
+[2]: https://github.com/omegacoreFLL/PythFinder/wiki/Introduction#what-makes-pythfinder-unique 
+[3]: https://github.com/omegacoreFLL/PythFinder/wiki/Introduction#future-plans 
+[4]: https://github.com/omegacoreFLL/PythFinder/wiki/Introduction#technology-utilized 
+[5]: https://github.com/omegacoreFLL/PythFinder/wiki/Introduction#library-stability 
+[6]: https://github.com/omegacoreFLL/PythFinder/wiki/Introduction#extended-documentation 
+[7]: https://github.com/omegacoreFLL/PythFinder/wiki/Window-size 
+[8]: https://github.com/omegacoreFLL/PythFinder/wiki/Background 
+[9]: https://github.com/omegacoreFLL/PythFinder/wiki/Robot 
+[10]: https://github.com/omegacoreFLL/PythFinder/wiki/Trail
+[11]: https://github.com/omegacoreFLL/PythFinder/wiki/Table-&-Fade#table
+[12]: https://github.com/omegacoreFLL/PythFinder/wiki/Table-&-Fade#fade
+
