@@ -15,6 +15,7 @@
 ### [Trail][10]
 ### [Table][11]
 ### [Fade][12]
+### [Constants][13]
 
 
 
@@ -33,4 +34,5 @@
 [10]: https://github.com/omegacoreFLL/PythFinder/wiki/Trail
 [11]: https://github.com/omegacoreFLL/PythFinder/wiki/Table-&-Fade#table
 [12]: https://github.com/omegacoreFLL/PythFinder/wiki/Table-&-Fade#fade
+[13]: https://github.com/omegacoreFLL/PythFinder/wiki/Constants
 
