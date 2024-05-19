@@ -18,12 +18,14 @@
 - [Constants][14]
     - [Explanation of each modifiable constant][15]
     - [Explanation of each non-modifiable constant][16]
+- [Controls][17]
+
 
 # **Menu**
-- [Buttons][17]
-    - [Naive implementation][18]
-    - [Abstract implementation][19]
-    - [Button types][20]
+- [Buttons][18]
+    - [Naive implementation][19]
+    - [Abstract implementation][20]
+    - [Button types][21]
 
 # **Trajectory**
 
@@ -47,7 +49,8 @@
 [14]: https://github.com/omegacoreFLL/PythFinder/wiki/Constants
 [15]: https://github.com/omegacoreFLL/PythFinder/wiki/Constants#explanation-of-each-modifiable-constant
 [16]: https://github.com/omegacoreFLL/PythFinder/wiki/Constants#explanation-of-each-non-modifiable-constant
-[17]: https://github.com/omegacoreFLL/PythFinder/wiki/Buttons
-[18]: https://github.com/omegacoreFLL/PythFinder/wiki/Buttons#naive-implementation
-[19]: https://github.com/omegacoreFLL/PythFinder/wiki/Buttons#abstraction-implementation
-[20]: https://github.com/omegacoreFLL/PythFinder/wiki/Buttons#button-types
+[17]: https://github.com/omegacoreFLL/PythFinder/wiki/Controls
+[18]: https://github.com/omegacoreFLL/PythFinder/wiki/Buttons
+[19]: https://github.com/omegacoreFLL/PythFinder/wiki/Buttons#naive-implementation
+[20]: https://github.com/omegacoreFLL/PythFinder/wiki/Buttons#abstraction-implementation
+[21]: https://github.com/omegacoreFLL/PythFinder/wiki/Buttons#button-types
