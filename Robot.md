@@ -43,14 +43,14 @@ This class is also responsable for displaying robot position information (in the
 <br/>
 
 <p align="right">
-    <a href=https://github.com/omegacoreFLL/PythFinder/wiki/Robot >next page →</a>
+    <a href=https://github.com/omegacoreFLL/PythFinder/wiki/Trail >next page →</a>
 </p>
 <p align="left">
     <a href=https://github.com/omegacoreFLL/PythFinder/wiki/Background >← previous page</a>
 </p>
 
 [998]: https://github.com/omegacoreFLL/PythFinder/wiki/Background
-[999]: https://github.com/omegacoreFLL/PythFinder/wiki/Robot
+[999]: https://github.com/omegacoreFLL/PythFinder/wiki/Trail
 
 
 
