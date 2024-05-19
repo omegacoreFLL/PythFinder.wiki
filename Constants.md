@@ -2,7 +2,7 @@ A storage-related file, '[constants.py][0]' packs all of the interface variables
 
 It is also used to load all the images making up the actual interface menu, scale them and all that sweet stuff.
 
-## Explanation of each modifiable constant:
+## Explanation of each modifiable constant
 * ``pixels_to_dec`` = how many pixels are in 1 decimeter ;
 * ``fps`` = frames per second the simulator runs at ;
 * ``robot_img_source`` = the path (starting from the C: directory) of the desired robot image ;
@@ -30,7 +30,7 @@ It is also used to load all the images making up the actual interface menu, scal
 
 <br/>
 
-## Explanation of each non-modifiable constant:
+## Explanation of each non-modifiable constant
 * ``COEFF_JOY_HEAD`` = pid coefficients for the controller used in the field centric mode ;
 * ``DRAW_ROBOT_BORDER`` = boolean on drawing a rectangle where the robot image margins are ;
 * ``FIELD_CENTRIC`` = boolean on field centric driving mode ;
