@@ -7,8 +7,8 @@
 <br/>
 
 <p align="right">
-    <a href= https://github.com/omegacoreFLL/PythFinder/wiki/Introduction#inspiration-for-this-project>next page →</a>
+    <a href= https://github.com/omegacoreFLL/PythFinder/wiki/Introduction >next page →</a>
 </p>
 
 
-[999]: https://github.com/omegacoreFLL/PythFinder/wiki/Introduction#inspiration-for-this-project
+[999]: https://github.com/omegacoreFLL/PythFinder/wiki/Introduction
