@@ -75,8 +75,16 @@ Each of the input types (stored as enums) are associated with their respective '
 
 Pressing a button is done with the ``○ / B`` button on the controller, but the ``left bumper`` can be used to set the current selected button to it's default value. Default in this case means the value it was initialized with, the value set when passing a '*Constants*' object to the simulator.
 
+<br/>
 
+<p align="right">
+    <a href=https://github.com/omegacoreFLL/PythFinder/wiki/Buttons#button-types >next page →</a>
+</p>
+<p align="left">
+    <a href=https://github.com/omegacoreFLL/PythFinder/wiki/Controls >← previous page</a>
+</p>
 
-
+[998]: https://github.com/omegacoreFLL/PythFinder/wiki/Controls
+[999]: https://github.com/omegacoreFLL/PythFinder/wiki/Buttons#button-types
 
 [0]: https://github.com/omegacoreFLL/PythFinder/blob/main/pythfinder/Components/Menu/buttons.py
