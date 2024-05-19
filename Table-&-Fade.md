@@ -32,14 +32,14 @@ This feature is used when displaying feedback for the user on manual (joystick) 
 <br/>
 
 <p align="right">
-    <a href=https://github.com/omegacoreFLL/PythFinder/wiki/Table-&-Fade#fade >next page →</a>
+    <a href=https://github.com/omegacoreFLL/PythFinder/wiki/Constants >next page →</a>
 </p>
 <p align="left">
     <a href=https://github.com/omegacoreFLL/PythFinder/wiki/Trail >← previous page</a>
 </p>
 
 [998]: https://github.com/omegacoreFLL/PythFinder/wiki/Trail
-[999]: https://github.com/omegacoreFLL/PythFinder/wiki/Table-&-Fade#fade
+[999]: https://github.com/omegacoreFLL/PythFinder/wiki/Constants
 
 
 [0]: https://github.com/omegacoreFLL/PythFinder/blob/main/pythfinder/Components/table.py
