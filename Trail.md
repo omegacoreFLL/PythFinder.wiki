@@ -85,12 +85,12 @@ elif self.segments[self.current_segment].points[-1] != (int(pose.x), int(pose.y)
 <br/>
 
 <p align="right">
-    <a href=https://github.com/omegacoreFLL/PythFinder/wiki/Buttons >next page →</a>
+    <a href=https://github.com/omegacoreFLL/PythFinder/wiki/Table-&-Fade#table >next page →</a>
 </p>
 <p align="left">
-    <a href=https://github.com/omegacoreFLL/PythFinder/wiki/Constants#explanation-of-each-non-modifiable-constant >← previous page</a>
+    <a href=https://github.com/omegacoreFLL/PythFinder/wiki/Robot >← previous page</a>
 </p>
 
-[998]: https://github.com/omegacoreFLL/PythFinder/wiki/Constants#explanation-of-each-non-modifiable-constant
-[999]: https://github.com/omegacoreFLL/PythFinder/wiki/Buttons
+[998]: https://github.com/omegacoreFLL/PythFinder/wiki/Robot
+[999]: https://github.com/omegacoreFLL/PythFinder/wiki/Table-&-Fade#table
 
