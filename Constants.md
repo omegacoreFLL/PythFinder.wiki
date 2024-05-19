@@ -2,6 +2,8 @@ A storage-related file, '[constants.py][0]' packs all of the interface variables
 
 It is also used to load all the images making up the actual interface menu, scale them and all that sweet stuff.
 
+<br/>
+
 # Explanation of each modifiable constant
 * ``pixels_to_dec`` = how many pixels are in 1 decimeter ;
 * ``fps`` = frames per second the simulator runs at ;
