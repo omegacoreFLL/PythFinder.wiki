@@ -6,7 +6,7 @@ The main building blocks of the menu are **Buttons**. Through them, users can ma
 
 <br/>
 
-## **Naive implementation** <br/>
+# **Naive implementation** <br/>
 We have buttons, but we need to navigate from one to another. How we do that?
 
 From the start, we wanted to control the movement through ``D-Pad buttons``. They looked like arrows and were quite intuitive to work with for this purpose. Our first, naive, implementation consisted of an imaginary coordinate grid, and each button was assigned a point. Let's say that ``+X`` is the right arrow and ``+Y`` is the up arrow. We start at (0,0) and incrementing or decrementing the values would be done with the arrows.
@@ -25,7 +25,7 @@ Obviously this is bad practice, just... don't do that. So we scrapped this idea 
 
 <br/>
 
-## **Abstraction implementation**
+# **Abstraction implementation**
 
 Welcome to a new era! We started to notice the similarities in the buttons, one of them being the movement.
 
@@ -43,7 +43,7 @@ Confused yet? There's more to come...
 
 <br/>
 
-## **Button types**
+# **Button types**
 
 Having a base of abstraction, an ``AbstractButton`` class, we can further expand it into different types of buttons, depending on their uses. Our classification looks something like this:
 - ``empty button``: used only for moving through buttons. Can't be pressed but can be selected ;
