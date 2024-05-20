@@ -1,7 +1,7 @@
 <br/>
 
 ***
-*Wellcome to the full-explanation of Omega Core's motion profiling library!*
+*Welcome to the full-explanation of Omega Core's motion profiling library!*
 ***
 
 <br/>
