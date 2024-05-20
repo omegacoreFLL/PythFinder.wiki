@@ -20,6 +20,7 @@ This is where we came in with **PythFinder**!
 
 # What makes PythFinder unique?
 
+* it's the first ever FLL motion profiling library out there \o/ ;
 * unlike roadrunner, this library doesn't install directly on the robot, resulting in faster calculations ;
 * the simulator, trajectory builder, and generator are all packaged in one single library while maintaining a friendly look similar to roadrunner's ;
 * the core logic behind the implementation is completely different (which will be covered in the following sections) ;
