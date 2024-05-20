@@ -1,6 +1,6 @@
 # **Inspiration for this project**
 
-Having a background as a singe programmer in the **FTC** (First Tech Challenge) competition, Contraș Adrian quickly became interested in the motion planning problematic (for wheeled robots). There is a very popular open-source library used by 80% of the teams to write autonomus routines, because it incorporates a complicated infrastructure, lots of functionalities through high level math, while keeping a user-friendly interface. 
+Having a background as a singe programmer in the **FTC** (First Tech Challenge) competition, our team's lead programmer quickly became interested in the motion planning problematic (for wheeled robots). There is a very popular open-source library used by 80% of the teams to write autonomus routines, because it incorporates a complicated infrastructure, lots of functionalities through high level math, while keeping a user-friendly interface. 
 
 This package (**roadrunner**) installs locally on the Control Hub (main board) besides the robot code, enabling trajectory generation. They also have two separate tools: a simulator and a dashboard (connecting to the CH's network on the browser). The code is mostly written is Kotlin, but has Java parts too.
 
